@@ -1,0 +1,745 @@
+{
+  "id": "prs-2026-11",
+  "source": "prs",
+  "month": "2026-11",
+  "url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+  "title": { "en": "November 2026", "hi": "नवंबर 2026" },
+  "intro": {
+    "en": "November 2026 was dominated by electoral reform, as three Bills introduced in Lok Sabha propose a 50% expansion of Lok Sabha and state Assemblies, a freeze on states' share of seats until 2051 and fresh delimitation. GDP grew 7.9% and industrial output 7.1% in the second quarter. The Cabinet revised the Agnipath scheme and approved schemes for critical mineral processing, grid-scale energy storage and construction equipment, while regulators issued new rules on motor insurance, e-banking fraud and KYC.",
+    "hi": "नवंबर 2026 में चुनावी सुधार प्रमुख रहे: लोकसभा में पेश तीन विधेयकों में लोकसभा और राज्य विधानसभाओं का 50% विस्तार, लोकसभा में राज्यों की सीटों के अनुपात को 2051 तक स्थिर रखना और नया परिसीमन प्रस्तावित है। दूसरी तिमाही में GDP 7.9% और औद्योगिक उत्पादन 7.1% बढ़ा। मंत्रिमंडल ने अग्निपथ योजना में संशोधन किया तथा महत्वपूर्ण खनिज प्रसंस्करण, ग्रिड-स्तरीय ऊर्जा भंडारण और निर्माण उपकरणों से जुड़ी योजनाओं को मंज़ूरी दी, जबकि नियामकों ने मोटर बीमा, इलेक्ट्रॉनिक बैंकिंग धोखाधड़ी और KYC पर नए नियम जारी किए।"
+  },
+  "highlights": [
+    {
+      "title": { "en": "Monsoon Session 2026 resumes", "hi": "मानसून सत्र 2026 फिर से शुरू" },
+      "summary": {
+        "en": "Parliament resumed its Monsoon Session on November 30, 2026, and Bills were introduced to raise the maximum size of Lok Sabha and state Assemblies and increase seats for states and UTs by 50%.",
+        "hi": "संसद का मानसून सत्र 30 नवंबर 2026 को फिर शुरू हुआ और लोकसभा तथा राज्य विधानसभाओं का अधिकतम आकार बढ़ाने और राज्यों व केंद्रशासित प्रदेशों की सीटें 50% बढ़ाने वाले विधेयक पेश किए गए।"
+      }
+    },
+    {
+      "title": { "en": "Delimitation Bills introduced in Lok Sabha", "hi": "लोकसभा में परिसीमन विधेयक पेश" },
+      "summary": {
+        "en": "The Bills would enlarge Lok Sabha and Assemblies by 50%, keep each state's share of Lok Sabha seats frozen until 2051 and base delimitation on the latest available census.",
+        "hi": "विधेयक लोकसभा और विधानसभाओं की सदस्य संख्या 50% बढ़ाएँगे, लोकसभा में प्रत्येक राज्य के हिस्से को 2051 तक स्थिर रखेंगे और परिसीमन को नवीनतम उपलब्ध जनगणना पर आधारित करेंगे।"
+      }
+    },
+    {
+      "title": { "en": "GDP grows 7.9% in Q2 2026-27", "hi": "2026-27 की दूसरी तिमाही में GDP वृद्धि 7.9%" },
+      "summary": {
+        "en": "Growth was below the 8.1% of the same quarter of 2025-26 but above the 7.8% recorded in the first quarter of 2026-27.",
+        "hi": "यह वृद्धि 2025-26 की समान तिमाही के 8.1% से कम, किंतु 2026-27 की पहली तिमाही के 7.8% से अधिक रही।"
+      }
+    },
+    {
+      "title": { "en": "Industrial production up 7.1% in Q2 2026-27", "hi": "दूसरी तिमाही में औद्योगिक उत्पादन 7.1% बढ़ा" },
+      "summary": {
+        "en": "Manufacturing grew 7.9% and electricity 10.8%, while mining shrank by 3.9%.",
+        "hi": "विनिर्माण में 7.9% और बिजली में 10.8% की वृद्धि हुई, जबकि खनन में 3.9% का संकुचन हुआ।"
+      }
+    },
+    {
+      "title": { "en": "Changes to Agnipath scheme approved", "hi": "अग्निपथ योजना में बदलाव को मंज़ूरी" },
+      "summary": {
+        "en": "25% of Agniveers will still be taken into regular service; the rest will serve two more years and may then enrol as regular soldiers.",
+        "hi": "25% अग्निवीरों को पहले की तरह नियमित सेवा में लिया जाएगा; शेष को दो वर्ष और सेवा में रखा जाएगा, जिसके बाद वे नियमित सैनिक के रूप में भर्ती हो सकेंगे।"
+      }
+    },
+    {
+      "title": { "en": "IRDAI's four-layer motor insurance structure", "hi": "IRDAI का चार-स्तरीय मोटर बीमा ढाँचा" },
+      "summary": {
+        "en": "Motor cover for private cars and two-wheelers is standardised into four categories, with premium shown separately for each and customer consent required.",
+        "hi": "निजी कारों और दोपहिया वाहनों के मोटर बीमा को चार मानक श्रेणियों में बाँटा गया है; प्रत्येक का प्रीमियम अलग से दिखाना और ग्राहक की सहमति लेना अनिवार्य होगा।"
+      }
+    },
+    {
+      "title": { "en": "Capex support for critical mineral processing", "hi": "महत्वपूर्ण खनिज प्रसंस्करण के लिए पूंजीगत व्यय सहायता" },
+      "summary": {
+        "en": "The scheme will fund domestic lithium and nickel processing facilities from 2026-27 to 2030-31.",
+        "hi": "यह योजना 2026-27 से 2030-31 तक घरेलू लिथियम और निकल प्रसंस्करण इकाइयों की स्थापना में सहायता देगी।"
+      }
+    },
+    {
+      "title": { "en": "Viability gap funding for energy storage", "hi": "ऊर्जा भंडारण के लिए व्यवहार्यता अंतर वित्तपोषण" },
+      "summary": {
+        "en": "Rs 14,500 crore will support 92 GWh of energy storage capacity between 2026-27 and 2030-31.",
+        "hi": "2026-27 से 2030-31 के बीच 92 GWh ऊर्जा भंडारण क्षमता के विकास के लिए 14,500 करोड़ रुपये की सहायता दी जाएगी।"
+      }
+    },
+    {
+      "title": { "en": "Standing Committees choose subjects", "hi": "स्थायी समितियों ने जाँच के विषय चुने" },
+      "summary": {
+        "en": "Subjects include consumer rights, drug trafficking, workers' social security, national defence, fodder security, farmer data protection and cooperatives.",
+        "hi": "विषयों में उपभोक्ता अधिकार, मादक पदार्थों की तस्करी, श्रमिकों की सामाजिक सुरक्षा, देश की रक्षा, चारा सुरक्षा, किसानों के डेटा की सुरक्षा और सहकारी समितियाँ शामिल हैं।"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "sector": { "en": "Parliament", "hi": "संसद" },
+      "items": [
+        {
+          "title": { "en": "Monsoon Session resumes with three seat-expansion Bills", "hi": "मानसून सत्र सीट-विस्तार संबंधी तीन विधेयकों के साथ फिर शुरू" },
+          "summary": {
+            "en": "Parliament's Monsoon Session resumed on November 30, 2026, with Lok Sabha meeting for four days till December 3 and Rajya Sabha on December 2 and 3. Three Bills were introduced to enlarge Lok Sabha and Assemblies, raise each state's and UT's Lok Sabha seats by 50% and change when women's reservation takes effect. An earlier set of three Bills from April 2026 failed: the Constitutional Amendment was defeated and the other two were withdrawn.",
+            "hi": "संसद का मानसून सत्र 30 नवंबर 2026 को फिर शुरू हुआ; लोकसभा की बैठक 3 दिसंबर तक चार दिन और राज्यसभा की बैठक 2 और 3 दिसंबर को निर्धारित है। लोकसभा और विधानसभाओं के विस्तार, प्रत्येक राज्य व केंद्रशासित प्रदेश की लोकसभा सीटें 50% बढ़ाने और महिला आरक्षण लागू होने का समय बदलने हेतु तीन विधेयक पेश हुए। अप्रैल 2026 में पेश ऐसे ही तीन विधेयकों में संविधान संशोधन विधेयक पराजित हुआ था और शेष दो वापस ले लिए गए थे।"
+          },
+          "key_points": [
+            { "en": "Session resumed on November 30, 2026; Lok Sabha to sit till December 3.", "hi": "सत्र 30 नवंबर 2026 को फिर शुरू; लोकसभा की बैठक 3 दिसंबर तक।" },
+            { "en": "The April 2026 Constitutional Amendment Bill on the same issue was defeated.", "hi": "इसी विषय पर अप्रैल 2026 का संविधान संशोधन विधेयक पराजित हो गया था।" },
+            { "en": "The two companion Bills of April 2026 were withdrawn.", "hi": "अप्रैल 2026 के दो सहयोगी विधेयक वापस ले लिए गए।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc"]
+        },
+        {
+          "title": { "en": "Standing Committees list subjects for 2026-27", "hi": "स्थायी समितियों ने 2026-27 के विषय सूचीबद्ध किए" },
+          "summary": {
+            "en": "Parliament constituted some of its Departmentally Related Standing Committees, which identified subjects to examine in 2026-27. These include dark patterns and greenwashing, consumer rights in banking and insurance, drug trafficking and narcotics control, deepfakes and internal security, social security for gig and platform workers, the roles of the Army, Navy and Air Force, fodder and feed security, farmer data protection and the functioning of cooperatives.",
+            "hi": "संसद ने अपनी कुछ विभाग-संबंधित स्थायी समितियों का गठन किया, जिन्होंने 2026-27 में जाँच के विषय तय किए। इनमें डार्क पैटर्न और ग्रीनवॉशिंग, बैंकिंग और बीमा क्षेत्र में उपभोक्ता अधिकार, मादक पदार्थों की तस्करी और नियंत्रण, डीपफ़ेक और आंतरिक सुरक्षा, गिग और प्लेटफ़ॉर्म श्रमिकों की सामाजिक सुरक्षा, थल सेना, नौसेना और वायु सेना की भूमिका, चारा और पशु आहार सुरक्षा, किसानों के डेटा की सुरक्षा तथा सहकारी समितियों का कामकाज शामिल हैं।"
+          },
+          "key_points": [
+            { "en": "Consumer Affairs panel: dark patterns, right to repair, consumer rights in banking and insurance.", "hi": "उपभोक्ता मामले समिति: डार्क पैटर्न, मरम्मत का अधिकार, बैंकिंग और बीमा में उपभोक्ता अधिकार।" },
+            { "en": "Home Affairs panel: drug trafficking, Left Wing Extremism, AI and deepfakes.", "hi": "गृह मामले समिति: मादक पदार्थों की तस्करी, वामपंथी उग्रवाद, AI और डीपफ़ेक।" },
+            { "en": "Labour panel: Labour Codes and social security of gig and platform workers.", "hi": "श्रम समिति: श्रम संहिताएँ और गिग व प्लेटफ़ॉर्म श्रमिकों की सामाजिक सुरक्षा।" }
+          ],
+          "exams": ["upsc", "state_psc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Law and Justice", "hi": "विधि और न्याय" },
+      "items": [
+        {
+          "title": { "en": "Delimitation Bills: bigger Lok Sabha, seat shares frozen till 2051", "hi": "परिसीमन विधेयक: बड़ी लोकसभा, सीटों का अनुपात 2051 तक स्थिर" },
+          "summary": {
+            "en": "The Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, 2026 were introduced on November 30. The cap on Lok Sabha rises from 550 to 850 and on a state Assembly from 500 to 650. States' seat shares, based on the 1971 census, stay frozen until 2051. Women's reservation will apply after the first delimitation under the Bill.",
+            "hi": "30 नवंबर को संविधान (132वाँ संशोधन) विधेयक, परिसीमन (द्वितीय) विधेयक और केंद्रशासित प्रदेश विधि (संशोधन) द्वितीय विधेयक, 2026 पेश किए गए। लोकसभा की अधिकतम सदस्य संख्या 550 से 850 और राज्य विधानसभा की 500 से 650 होगी। 1971 की जनगणना पर आधारित राज्यों का सीट-अनुपात 2051 तक स्थिर रहेगा। महिला आरक्षण विधेयक के तहत पहले परिसीमन के बाद लागू होगा।"
+          },
+          "key_points": [
+            { "en": "Maximum Lok Sabha strength: 550 to 850; state Assembly: 500 to 650.", "hi": "लोकसभा की अधिकतम सदस्य संख्या: 550 से 850; राज्य विधानसभा: 500 से 650।" },
+            { "en": "First delimitation after the Bill must raise every state's and UT's seats by 50%, using the latest census.", "hi": "विधेयक के बाद पहले परिसीमन में नवीनतम जनगणना के आधार पर हर राज्य व केंद्रशासित प्रदेश की सीटें 50% बढ़ेंगी।" },
+            { "en": "Women's one-third reservation (106th Amendment, 2023) to start after the first delimitation, not the first census.", "hi": "महिलाओं का एक-तिहाई आरक्षण (106वाँ संशोधन, 2023) पहली जनगणना के बजाय पहले परिसीमन के बाद लागू होगा।" },
+            { "en": "Delimitation Commission: chaired by a serving or former Supreme Court judge, with the CEC (or an EC he nominates) and the State Election Commissioner; 5 MPs and 5 MLAs per state as non-voting associates.", "hi": "परिसीमन आयोग: अध्यक्ष सर्वोच्च न्यायालय के वर्तमान या पूर्व न्यायाधीश; सदस्य मुख्य निर्वाचन आयुक्त (या उनके द्वारा नामित निर्वाचन आयुक्त) और राज्य निर्वाचन आयुक्त; प्रत्येक राज्य से 5 सांसद और 5 विधायक मताधिकार-रहित सहयोगी सदस्य।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways", "defence", "teaching"]
+        },
+        {
+          "title": { "en": "Fast Track Special Courts scheme continued till 2031", "hi": "फास्ट ट्रैक विशेष न्यायालय योजना 2031 तक जारी" },
+          "summary": {
+            "en": "The Cabinet extended the centrally sponsored scheme for Fast Track Special Courts, which try rape and POCSO Act cases, for 2026-2031. The outlay is Rs 3,788 crore (Rs 2,353 crore central, Rs 1,435 crore state share). The number of FTSCs rises from 779 to 850, and each court gets a special public prosecutor, one judicial officer and six support staff. The scheme began in 2019.",
+            "hi": "मंत्रिमंडल ने बलात्कार और POCSO अधिनियम के मामलों की सुनवाई करने वाले फास्ट ट्रैक विशेष न्यायालयों (FTSC) की केंद्र प्रायोजित योजना को 2026-2031 तक बढ़ाया। परिव्यय 3,788 करोड़ रुपये है (केंद्र का हिस्सा 2,353 करोड़ और राज्यों का 1,435 करोड़ रुपये)। FTSC की संख्या 779 से बढ़कर 850 होगी और प्रत्येक न्यायालय में एक विशेष लोक अभियोजक, एक न्यायिक अधिकारी और छह सहायक कर्मचारी होंगे। योजना 2019 में शुरू हुई थी।"
+          },
+          "key_points": [
+            { "en": "Outlay Rs 3,788 crore for 2026-2031; central share Rs 2,353 crore.", "hi": "2026-2031 के लिए परिव्यय 3,788 करोड़ रुपये; केंद्र का हिस्सा 2,353 करोड़ रुपये।" },
+            { "en": "FTSCs increased from 779 to 850, including exclusive POCSO courts.", "hi": "विशिष्ट POCSO न्यायालयों सहित FTSC की संख्या 779 से बढ़ाकर 850।" },
+            { "en": "Each FTSC: one judicial officer, six support staff (earlier seven) and a special public prosecutor.", "hi": "प्रत्येक FTSC: एक न्यायिक अधिकारी, छह सहायक कर्मचारी (पहले सात) और एक विशेष लोक अभियोजक।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "teaching"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Macroeconomic Development", "hi": "समष्टि आर्थिक विकास" },
+      "items": [
+        {
+          "title": { "en": "GDP grows 7.9% in Q2 2026-27", "hi": "2026-27 की दूसरी तिमाही में GDP वृद्धि 7.9%" },
+          "summary": {
+            "en": "Real GDP (constant 2022-23 prices) grew 7.9% in July-September 2026, slower than 8.1% a year earlier but faster than 7.8% in April-June. Nominal GDP grew 12.5% against 8.4% a year earlier. Within GVA, financial, real estate, IT and professional services grew fastest (11.8%), followed by electricity and utilities (10.8%) and construction (9.8%); mining contracted 5.2%.",
+            "hi": "जुलाई-सितंबर 2026 में वास्तविक GDP (2022-23 की स्थिर कीमतों पर) 7.9% बढ़ा, जो एक वर्ष पहले के 8.1% से कम, किंतु अप्रैल-जून के 7.8% से अधिक है। नाममात्र GDP 12.5% बढ़ा, जबकि एक वर्ष पहले यह 8.4% था। GVA में सबसे तेज़ वृद्धि वित्तीय, रियल एस्टेट, IT और पेशेवर सेवाओं (11.8%) में रही, उसके बाद बिजली व अन्य जनोपयोगी सेवाएँ (10.8%) और निर्माण (9.8%) रहे; खनन में 5.2% संकुचन हुआ।"
+          },
+          "key_points": [
+            { "en": "Q2 2026-27 real GDP growth: 7.9% (Q2 2025-26: 8.1%; Q1 2026-27: 7.8%).", "hi": "2026-27 की दूसरी तिमाही में वास्तविक GDP वृद्धि: 7.9% (2025-26 की दूसरी तिमाही: 8.1%; 2026-27 की पहली तिमाही: 7.8%)।" },
+            { "en": "Nominal GDP growth: 12.5%.", "hi": "नाममात्र GDP वृद्धि: 12.5%।" },
+            { "en": "Fastest-growing sector: financial, real estate, IT and professional services (11.8%).", "hi": "सबसे तेज़ी से बढ़ने वाला क्षेत्र: वित्तीय, रियल एस्टेट, IT और पेशेवर सेवाएँ (11.8%)।" },
+            { "en": "Base year for GDP estimates: 2022-23.", "hi": "GDP अनुमानों का आधार वर्ष: 2022-23।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking", "railways"]
+        },
+        {
+          "title": { "en": "Industrial production grows 7.1% in Q2 2026-27", "hi": "दूसरी तिमाही में औद्योगिक उत्पादन 7.1% बढ़ा" },
+          "summary": {
+            "en": "The Index of Industrial Production rose 7.1% in July-September 2026, up from 4.6% a year earlier. Manufacturing grew 7.9% (4.4% a year earlier) and electricity 10.8% (a 1.2% contraction a year earlier), while mining fell 3.9% after 14.1% growth. Manufacturing carries the largest weight in IIP at 76%, followed by mining (11%) and electricity (10.9%).",
+            "hi": "जुलाई-सितंबर 2026 में औद्योगिक उत्पादन सूचकांक (IIP) 7.1% बढ़ा, जबकि एक वर्ष पहले यह वृद्धि 4.6% थी। विनिर्माण 7.9% (पिछले वर्ष 4.4%) और बिजली 10.8% (पिछले वर्ष 1.2% संकुचन) बढ़ी, जबकि 14.1% वृद्धि के बाद खनन में 3.9% की गिरावट आई। IIP में सर्वाधिक भार विनिर्माण का (76%) है, उसके बाद खनन (11%) और बिजली (10.9%) का।"
+          },
+          "key_points": [
+            { "en": "IIP growth in Q2 2026-27: 7.1% (Q2 2025-26: 4.6%).", "hi": "2026-27 की दूसरी तिमाही में IIP वृद्धि: 7.1% (2025-26 की दूसरी तिमाही: 4.6%)।" },
+            { "en": "Manufacturing +7.9%, electricity +10.8%, mining -3.9%.", "hi": "विनिर्माण +7.9%, बिजली +10.8%, खनन -3.9%।" },
+            { "en": "IIP weights: manufacturing 76%, mining 11%, electricity 10.9%.", "hi": "IIP में भार: विनिर्माण 76%, खनन 11%, बिजली 10.9%।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking", "railways"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Finance", "hi": "वित्त" },
+      "items": [
+        {
+          "title": { "en": "Credit Guarantee Fund for Micro Units extended to 2031", "hi": "सूक्ष्म इकाइयों के लिए ऋण गारंटी कोष 2031 तक बढ़ाया गया" },
+          "summary": {
+            "en": "The Cabinet continued the Credit Guarantee Fund for Micro Units (CGFMU) for five years, till March 31, 2031, with a Rs 5,000 crore corpus. It guarantees lenders against defaults on Pradhan Mantri Mudra Yojana loans. The annual guarantee fee for lenders falls from 1% to 0.75%, while for Self-Help Groups it stays at 0.25% in the first year and 0.5% afterwards.",
+            "hi": "मंत्रिमंडल ने सूक्ष्म इकाइयों के लिए ऋण गारंटी कोष (CGFMU) को 5,000 करोड़ रुपये की निधि के साथ पाँच वर्ष, यानी 31 मार्च 2031 तक जारी रखा। यह प्रधानमंत्री मुद्रा योजना के ऋणों में चूक होने पर ऋणदाता संस्थाओं को गारंटी देता है। ऋणदाताओं का वार्षिक गारंटी शुल्क 1% से घटाकर 0.75% किया गया है, जबकि स्वयं सहायता समूहों (SHG) के लिए यह पहले वर्ष 0.25% और बाद के वर्षों में 0.5% ही रहेगा।"
+          },
+          "key_points": [
+            { "en": "CGFMU continued till March 31, 2031 with a Rs 5,000 crore corpus.", "hi": "CGFMU 5,000 करोड़ रुपये की निधि के साथ 31 मार्च 2031 तक जारी।" },
+            { "en": "Covers defaults on Pradhan Mantri Mudra Yojana loans.", "hi": "प्रधानमंत्री मुद्रा योजना के ऋणों में चूक पर गारंटी।" },
+            { "en": "Annual guarantee fee cut from 1% to 0.75%; SHG fee unchanged.", "hi": "वार्षिक गारंटी शुल्क 1% से घटाकर 0.75%; SHG के लिए शुल्क अपरिवर्तित।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking"]
+        },
+        {
+          "title": { "en": "SEBI allows net settlement of funds for mutual funds", "hi": "SEBI ने म्यूचुअल फंड के लिए निधियों के निवल निपटान की अनुमति दी" },
+          "summary": {
+            "en": "Institutional investors now settle cash-market trades on a gross basis. SEBI will let mutual fund schemes offset payments for eligible purchases against sale proceeds, cutting short-term funding needs. Only outright trades qualify; derivatives, securities lending and short sales are excluded. Netting is allowed only within a single scheme and settlement cycle, securities still settle gross, and the framework applies from April 1, 2027.",
+            "hi": "अभी संस्थागत निवेशक नकद बाज़ार के सौदों का निपटान सकल आधार पर करते हैं। SEBI म्यूचुअल फंड योजनाओं को पात्र खरीद के भुगतान को बिक्री से प्राप्त राशि से समायोजित करने देगा, जिससे अल्पकालिक धन की ज़रूरत घटेगी। केवल एकतरफ़ा सौदे पात्र होंगे; डेरिवेटिव, प्रतिभूति उधार और शॉर्ट सेल बाहर रहेंगे। समायोजन केवल एक ही योजना और निपटान चक्र के भीतर होगा, प्रतिभूतियों का निपटान सकल ही रहेगा, और यह ढाँचा 1 अप्रैल 2027 से लागू होगा।"
+          },
+          "key_points": [
+            { "en": "Net settlement applies to funds only; securities continue to settle gross.", "hi": "निवल निपटान केवल निधियों पर; प्रतिभूतियों का निपटान सकल आधार पर जारी।" },
+            { "en": "No netting across different schemes.", "hi": "अलग-अलग योजनाओं के बीच समायोजन की अनुमति नहीं।" },
+            { "en": "Effective from April 1, 2027; trustees to review implementation.", "hi": "1 अप्रैल 2027 से लागू; ट्रस्टी कार्यान्वयन की समीक्षा करेंगे।" }
+          ],
+          "exams": ["upsc", "banking"]
+        },
+        {
+          "title": { "en": "SEBI framework for depository receipts on InvIT units", "hi": "InvIT इकाइयों पर डिपॉज़िटरी रसीदों के लिए SEBI का ढाँचा" },
+          "summary": {
+            "en": "SEBI permitted depository receipts (foreign-currency instruments for overseas investors) backed by units of Infrastructure Investment Trusts. They can be listed only on the India International Exchange and NSE International Exchange in the IFSC. Holders must be non-residents; units must be held with a domestic custodian; DRs cannot be priced below domestic issues. An India-listed InvIT needs 75% unitholder approval to issue DRs. Effective November 2, 2026.",
+            "hi": "SEBI ने अवसंरचना निवेश न्यासों (InvIT) की इकाइयों पर आधारित डिपॉज़िटरी रसीदों (DR) की अनुमति दी; ये विदेशी निवेशकों के लिए विदेशी मुद्रा में अंकित साधन हैं। इन्हें केवल अंतरराष्ट्रीय वित्तीय सेवा केंद्र (IFSC) में इंडिया इंटरनेशनल एक्सचेंज और NSE इंटरनेशनल एक्सचेंज पर सूचीबद्ध किया जा सकेगा। धारक अनिवासी होंगे, इकाइयाँ घरेलू संरक्षक के पास रहेंगी और DR का मूल्य घरेलू निर्गम से कम नहीं होगा। भारत में सूचीबद्ध InvIT को DR जारी करने हेतु 75% इकाईधारकों की स्वीकृति चाहिए। यह 2 नवंबर 2026 से लागू है।"
+          },
+          "key_points": [
+            { "en": "DRs listable only on India INX and NSE IX in the IFSC.", "hi": "DR केवल IFSC में इंडिया INX और NSE IX पर सूचीबद्ध होंगी।" },
+            { "en": "DR holders must be non-residents of India.", "hi": "DR धारक भारत के अनिवासी होने चाहिए।" },
+            { "en": "Wilful defaulters and fugitive economic offenders are ineligible.", "hi": "इरादतन चूककर्ता और भगोड़े आर्थिक अपराधी अपात्र।" }
+          ],
+          "exams": ["upsc", "banking"]
+        },
+        {
+          "title": { "en": "RBI draft directions against e-banking fraud", "hi": "इलेक्ट्रॉनिक बैंकिंग धोखाधड़ी रोकने के लिए RBI के मसौदा निर्देश" },
+          "summary": {
+            "en": "RBI's draft Directions, covering commercial, small finance, payments, local area, regional rural and co-operative banks, let customers switch digital channels off and on and set transaction limits. A 'Stop Switch' would block all future customer-initiated debits. Digital channels would be off by default at onboarding. An optional Trusted Person could authenticate large transfers. Bank negligence is widened. Proposed start: July 1, 2027.",
+            "hi": "वाणिज्यिक, लघु वित्त, भुगतान, स्थानीय क्षेत्र, क्षेत्रीय ग्रामीण और सहकारी बैंकों पर लागू RBI के मसौदा निर्देशों में ग्राहक डिजिटल माध्यमों को बंद-चालू कर सकेंगे और लेन-देन सीमा तय कर सकेंगे। 'स्टॉप स्विच' से भविष्य के सभी ग्राहक-आरंभित डेबिट तुरंत रोके जा सकेंगे। खाता खोलते समय डिजिटल माध्यम डिफ़ॉल्ट रूप से बंद रहेंगे। वैकल्पिक 'विश्वसनीय व्यक्ति' बड़े अंतरणों को प्रमाणित कर सकेगा। बैंक की लापरवाही की परिभाषा भी व्यापक हुई है। प्रस्तावित प्रभावी तिथि: 1 जुलाई 2027।"
+          },
+          "key_points": [
+            { "en": "Stop Switch: instantly disables all future customer-initiated debits; loan EMI mandates unaffected.", "hi": "स्टॉप स्विच: भविष्य के सभी ग्राहक-आरंभित डेबिट तुरंत बंद; ऋण किस्तों के अधिदेश अप्रभावित।" },
+            { "en": "Trusted Person Mechanism does not apply to UPI, merchant or recurring payments.", "hi": "विश्वसनीय व्यक्ति तंत्र UPI, व्यापारी भुगतान और आवर्ती भुगतानों पर लागू नहीं।" },
+            { "en": "Proposed from July 1, 2027; some negligence provisions from January 1, 2027; comments till December 14, 2026.", "hi": "1 जुलाई 2027 से प्रस्तावित; लापरवाही संबंधी कुछ प्रावधान 1 जनवरी 2027 से; सुझाव 14 दिसंबर 2026 तक।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking"]
+        },
+        {
+          "title": { "en": "SEBI simplifies KYC norms for securities market", "hi": "SEBI ने प्रतिभूति बाज़ार के KYC मानदंड सरल किए" },
+          "summary": {
+            "en": "SEBI simplified client onboarding and the risk framework for KYC Registration Agencies (KRAs). Intermediaries will collect income range, occupation and tax disclosures, which KRAs will hold centrally. KRAs will stop sending KYC updates for closed accounts, for accounts not opened within 21 working days of a KYC download, and for mutual fund clients with zero balance for six months. Aadhaar-linked mobiles verified by a KRA need no re-verification. Effective December 24, 2026.",
+            "hi": "SEBI ने ग्राहक जोड़ने की प्रक्रिया और KYC पंजीकरण एजेंसियों (KRA) के जोखिम ढाँचे को सरल बनाया। मध्यस्थ आय सीमा, व्यवसाय और कर संबंधी जानकारी जुटाएँगे, जिसे KRA केंद्रीय रूप से रखेंगी। बंद खातों, KYC डाउनलोड के 21 कार्यदिवस में न खुले खातों और छह माह से शून्य शेष वाले म्यूचुअल फंड ग्राहकों के KYC अद्यतन KRA नहीं भेजेंगी। KRA द्वारा सत्यापित आधार-लिंक्ड मोबाइल का पुनः सत्यापन आवश्यक नहीं होगा। यह 24 दिसंबर 2026 से लागू होगा।"
+          },
+          "key_points": [
+            { "en": "KRAs to hold income range, occupation and tax data centrally.", "hi": "KRA आय सीमा, व्यवसाय और कर संबंधी आँकड़े केंद्रीय रूप से रखेंगी।" },
+            { "en": "No KYC updates if account not opened within 21 working days of download.", "hi": "डाउनलोड के 21 कार्यदिवस में खाता न खुलने पर KYC अद्यतन नहीं भेजे जाएँगे।" },
+            { "en": "Revised norms effective December 24, 2026.", "hi": "संशोधित मानदंड 24 दिसंबर 2026 से लागू।" }
+          ],
+          "exams": ["upsc", "banking"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Defence", "hi": "रक्षा" },
+      "items": [
+        {
+          "title": { "en": "Cabinet approves changes to Agnipath scheme", "hi": "मंत्रिमंडल ने अग्निपथ योजना में बदलाव को मंज़ूरी दी" },
+          "summary": {
+            "en": "Under Agnipath, launched in June 2022, Agniveers serve four years, after which 25% are offered regular employment on merit. The Cabinet has now decided that the other 75% will be retained for two more years with higher pay, a larger Seva Nidhi package and seniority benefits. After this, they can enrol as regular soldiers if willing and if they meet the selection criteria.",
+            "hi": "जून 2022 में शुरू हुई अग्निपथ योजना में अग्निवीर चार वर्ष सेवा करते हैं, जिसके बाद योग्यता के आधार पर 25% को नियमित नियुक्ति दी जाती है। मंत्रिमंडल ने अब तय किया है कि शेष 75% अग्निवीरों को अधिक पारिश्रमिक, बढ़े हुए सेवा निधि पैकेज और वरिष्ठता लाभों के साथ दो वर्ष और सेवा में रखा जाएगा। इसके बाद इच्छुक और चयन मानदंड पूरे करने वाले अग्निवीर नियमित सैनिक के रूप में भर्ती हो सकेंगे।"
+          },
+          "key_points": [
+            { "en": "Agnipath introduced in June 2022; initial engagement of four years.", "hi": "अग्निपथ जून 2022 में शुरू; प्रारंभिक सेवा अवधि चार वर्ष।" },
+            { "en": "Remaining 75% Agniveers get an additional two-year engagement.", "hi": "शेष 75% अग्निवीरों को दो वर्ष की अतिरिक्त सेवा।" },
+            { "en": "Extra period brings higher pay, enhanced Seva Nidhi and seniority benefits.", "hi": "अतिरिक्त अवधि में अधिक पारिश्रमिक, बढ़ी सेवा निधि और वरिष्ठता लाभ।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways", "defence"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Industry", "hi": "उद्योग" },
+      "items": [
+        {
+          "title": { "en": "Rs 11,000 crore scheme for construction and infrastructure equipment", "hi": "निर्माण और अवसंरचना उपकरणों के लिए 11,000 करोड़ रुपये की योजना" },
+          "summary": {
+            "en": "The Cabinet approved a scheme to build a domestic manufacturing ecosystem for advanced construction and infrastructure equipment (CIE) such as ship-to-shore cranes, tunnel boring machines, hydraulic excavators and off-highway trucks, plus a dedicated testing facility. The Rs 11,000 crore scheme runs for eight years (2026-27 to 2033-34). Equipment makers and component makers get 8% to 13% of incremental sales over five years.",
+            "hi": "मंत्रिमंडल ने शिप-टू-शोर क्रेन, सुरंग खोदने वाली मशीन, हाइड्रोलिक उत्खनक और ऑफ़-हाईवे ट्रक जैसे उन्नत निर्माण और अवसंरचना उपकरणों (CIE) के घरेलू विनिर्माण तंत्र तथा एक समर्पित परीक्षण सुविधा के लिए योजना को मंज़ूरी दी। 11,000 करोड़ रुपये की यह योजना आठ वर्ष (2026-27 से 2033-34) चलेगी। मूल उपकरण निर्माताओं और पुर्ज़ा निर्माताओं को पाँच वर्षों में वृद्धिशील बिक्री के 8% से 13% तक प्रोत्साहन मिलेगा।"
+          },
+          "key_points": [
+            { "en": "Outlay Rs 11,000 crore over eight years, 2026-27 to 2033-34.", "hi": "आठ वर्षों (2026-27 से 2033-34) के लिए परिव्यय 11,000 करोड़ रुपये।" },
+            { "en": "Facilities to be set up by 2027-28; incentives paid till 2032-33.", "hi": "इकाइयाँ 2027-28 तक स्थापित होंगी; प्रोत्साहन 2032-33 तक दिए जाएँगे।" },
+            { "en": "Incentive: 8%-13% of incremental sales value.", "hi": "प्रोत्साहन: वृद्धिशील बिक्री मूल्य का 8%-13%।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Transport", "hi": "परिवहन" },
+      "items": [
+        {
+          "title": { "en": "IRDAI's four-layer motor insurance policy", "hi": "IRDAI की चार-स्तरीय मोटर बीमा पॉलिसी" },
+          "summary": {
+            "en": "Acting on an August 2026 Supreme Court direction (the Court noted almost 56% of vehicles were uninsured as of December 2024), IRDAI set a four-layer structure for private cars and two-wheelers from December 15, 2026: mandatory third-party liability, optional liability to occupants or pillion riders, personal accident cover (mandatory for the owner) and optional own-damage cover. Policy wording is standardised and each premium shown separately.",
+            "hi": "अगस्त 2026 के सर्वोच्च न्यायालय के निर्देश पर (न्यायालय ने पाया था कि दिसंबर 2024 तक लगभग 56% वाहन बीमित नहीं थे) IRDAI ने 15 दिसंबर 2026 से निजी कारों और दोपहिया वाहनों के लिए चार-स्तरीय ढाँचा तय किया: अनिवार्य तृतीय-पक्ष दायित्व, सवारियों या पीछे बैठे व्यक्ति के प्रति वैकल्पिक दायित्व, व्यक्तिगत दुर्घटना कवर (मालिक के लिए अनिवार्य) और वैकल्पिक स्वयं-क्षति कवर। पॉलिसी की शब्दावली मानकीकृत होगी और प्रत्येक का प्रीमियम अलग दिखाया जाएगा।"
+          },
+          "key_points": [
+            { "en": "Third-party liability mandatory; own-damage cover optional.", "hi": "तृतीय-पक्ष दायित्व अनिवार्य; स्वयं-क्षति कवर वैकल्पिक।" },
+            { "en": "Personal accident cover mandatory for the owner-insured.", "hi": "व्यक्तिगत दुर्घटना कवर बीमित मालिक के लिए अनिवार्य।" },
+            { "en": "Insurers must integrate the structure with Bima Sugam by December 15, 2026.", "hi": "बीमाकर्ताओं को 15 दिसंबर 2026 तक इस ढाँचे को बीमा सुगम प्लेटफ़ॉर्म से जोड़ना होगा।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking"]
+        },
+        {
+          "title": { "en": "NHAI guidelines for barrier-free tolling", "hi": "बाधा-रहित टोलिंग के लिए NHAI के दिशानिर्देश" },
+          "summary": {
+            "en": "NHAI issued guidelines for Multi-Lane Free Flow tolling on upcoming and under-construction national highways of four lanes or more, so vehicles need not stop at toll plazas. Tolls will be deducted from FASTags using electronic readers and number plate recognition cameras, with electronic notices for vehicles lacking a valid FASTag. Projects nearing completion with toll equipment already installed will switch later.",
+            "hi": "NHAI ने चार या अधिक लेन वाले आगामी और निर्माणाधीन राष्ट्रीय राजमार्गों पर मल्टी-लेन फ़्री फ़्लो टोलिंग के लिए दिशानिर्देश जारी किए, ताकि वाहनों को टोल प्लाज़ा पर रुकना न पड़े। इलेक्ट्रॉनिक रीडर और नंबर प्लेट पहचान कैमरों से FASTag के ज़रिए टोल स्वतः कटेगा, और वैध FASTag न होने पर इलेक्ट्रॉनिक नोटिस जारी होगा। जिन परियोजनाओं में टोल उपकरण पहले से लग चुके हैं, वे बाद में इसे अपनाएँगी।"
+          },
+          "key_points": [
+            { "en": "Applies to future and under-construction four-lane-plus national highways.", "hi": "भविष्य के और निर्माणाधीन चार-लेन या अधिक के राष्ट्रीय राजमार्गों पर लागू।" },
+            { "en": "Uses FASTag readers and number plate recognition cameras.", "hi": "FASTag रीडर और नंबर प्लेट पहचान कैमरों का उपयोग।" },
+            { "en": "Electronic notices for vehicles without a working FASTag.", "hi": "कार्यरत FASTag न होने पर इलेक्ट्रॉनिक नोटिस।" }
+          ],
+          "exams": ["ssc", "railways", "state_psc", "upsc"]
+        },
+        {
+          "title": { "en": "PUC certificate validity revised", "hi": "PUC प्रमाणपत्र की वैधता में संशोधन" },
+          "summary": {
+            "en": "The Ministry of Road Transport and Highways amended the Central Motor Vehicles Rules, 1989. PUC certificates now last three months for BS-I to BS-III vehicles and six months (earlier one year) for BS-IV vehicles. For BS-VI vehicles up to six years old, validity rises to three years for non-transport and two years for transport vehicles; BS-VI vehicles over ten years old get six months. New vehicles lose their one-year exemption.",
+            "hi": "सड़क परिवहन और राजमार्ग मंत्रालय ने केंद्रीय मोटर यान नियम, 1989 में संशोधन किया। अब PUC प्रमाणपत्र BS-I से BS-III वाहनों के लिए तीन माह और BS-IV वाहनों के लिए छह माह (पहले एक वर्ष) वैध होगा। छह वर्ष तक पुराने BS-VI वाहनों के लिए वैधता गैर-परिवहन वाहनों में तीन वर्ष और परिवहन वाहनों में दो वर्ष होगी; दस वर्ष से पुराने BS-VI वाहनों के लिए छह माह। नए वाहनों को मिली एक वर्ष की छूट समाप्त कर दी गई है।"
+          },
+          "key_points": [
+            { "en": "BS-IV: PUC validity cut from one year to six months.", "hi": "BS-IV: PUC वैधता एक वर्ष से घटाकर छह माह।" },
+            { "en": "BS-VI up to six years old: three years (non-transport), two years (transport).", "hi": "छह वर्ष तक पुराने BS-VI: तीन वर्ष (गैर-परिवहन), दो वर्ष (परिवहन)।" },
+            { "en": "New vehicles no longer exempt from carrying PUC for the first year.", "hi": "नए वाहनों को पहले वर्ष PUC साथ रखने की छूट समाप्त।" }
+          ],
+          "exams": ["ssc", "railways", "state_psc", "upsc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Electronics and IT", "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी" },
+      "items": [
+        {
+          "title": { "en": "Amendments to Electronics Component Manufacturing Scheme", "hi": "इलेक्ट्रॉनिक्स पुर्ज़ा विनिर्माण योजना में संशोधन" },
+          "summary": {
+            "en": "MeitY amended the Electronics Component Manufacturing Scheme (ECMS) guidelines. For applicants already incentivised under other schemes for the same product, baseline sales will be the higher of sales at 75% capacity use or actual base-year sales. Units under target segment D must run for at least three years from commercial production or one year after the last incentive, whichever is later, or refund incentives. Non-electronics-use products may qualify under segment D.",
+            "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय ने इलेक्ट्रॉनिक्स पुर्ज़ा विनिर्माण योजना (ECMS) के दिशानिर्देशों में संशोधन किया। उसी उत्पाद के लिए अन्य योजनाओं से प्रोत्साहन पा चुके आवेदकों की आधार बिक्री 75% क्षमता उपयोग वाली बिक्री और आधार वर्ष की वास्तविक बिक्री में से जो अधिक हो, वह होगी। लक्ष्य खंड D की इकाइयों को वाणिज्यिक उत्पादन से कम से कम तीन वर्ष या अंतिम प्रोत्साहन के एक वर्ष बाद तक, जो भी बाद में हो, चालू रहना होगा, अन्यथा प्रोत्साहन लौटाना होगा। इलेक्ट्रॉनिक्स से इतर उपयोग वाले उत्पाद भी खंड D में पात्र हो सकते हैं।"
+          },
+          "key_points": [
+            { "en": "Incentives are based on incremental sales over a baseline.", "hi": "प्रोत्साहन आधार बिक्री से अधिक की वृद्धिशील बिक्री पर।" },
+            { "en": "Baseline for repeat beneficiaries: higher of 75% capacity-utilisation sales or actual base-year sales.", "hi": "पहले लाभ पा चुके आवेदकों की आधार बिक्री: 75% क्षमता उपयोग वाली बिक्री या आधार वर्ष की वास्तविक बिक्री में से अधिक।" },
+            { "en": "Segment D units closing early must refund incentives.", "hi": "समय से पहले बंद होने वाली खंड D इकाइयों को प्रोत्साहन लौटाना होगा।" }
+          ],
+          "exams": ["upsc", "banking"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Coal and Mines", "hi": "कोयला और खान" },
+      "items": [
+        {
+          "title": { "en": "Capex support scheme for critical mineral processing", "hi": "महत्वपूर्ण खनिज प्रसंस्करण के लिए पूंजीगत व्यय सहायता योजना" },
+          "summary": {
+            "en": "The Cabinet approved a Rs 2,814 crore scheme (2026-27 to 2030-31) to set up domestic plants turning lithium and nickel into high-purity compounds, with cobalt expected as a nickel by-product. It offers a 30% capital subsidy for two lithium plants (at least 30 kilotons each) and two nickel plants (at least 50 kilotons each), capped at Rs 500 crore and Rs 900 crore per beneficiary respectively.",
+            "hi": "मंत्रिमंडल ने लिथियम और निकल को उच्च शुद्धता वाले यौगिकों में बदलने वाली घरेलू इकाइयों के लिए 2,814 करोड़ रुपये की योजना (2026-27 से 2030-31) को मंज़ूरी दी; निकल उत्पादन के उप-उत्पाद के रूप में कोबाल्ट भी प्राप्त होने की आशा है। दो लिथियम संयंत्रों (प्रत्येक न्यूनतम 30 किलोटन) और दो निकल संयंत्रों (प्रत्येक न्यूनतम 50 किलोटन) को 30% पूंजी सब्सिडी मिलेगी, जिसकी अधिकतम सीमा प्रति लाभार्थी क्रमशः 500 करोड़ और 900 करोड़ रुपये है।"
+          },
+          "key_points": [
+            { "en": "Outlay Rs 2,814 crore; 30% capital subsidy on eligible investment.", "hi": "परिव्यय 2,814 करोड़ रुपये; पात्र निवेश पर 30% पूंजी सब्सिडी।" },
+            { "en": "Four plants: two lithium, two nickel; cobalt as a by-product of nickel.", "hi": "चार संयंत्र: दो लिथियम, दो निकल; कोबाल्ट निकल का उप-उत्पाद।" },
+            { "en": "Two-stage selection: technical qualification, then bidding for lowest capex support.", "hi": "दो-चरणीय चयन: पहले तकनीकी योग्यता, फिर न्यूनतम पूंजी सहायता के लिए बोली।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc"]
+        },
+        {
+          "title": { "en": "Guidelines for mining and mine closure plans for coal and lignite", "hi": "कोयला और लिग्नाइट खानों की खनन व खान-बंदी योजनाओं के दिशानिर्देश" },
+          "summary": {
+            "en": "The Ministry of Coal requires every coal and lignite block to have a Mining Plan approved by the Coal Controller Organisation, valid for the mine's life or 30 years, whichever is earlier. Mines of two million tonnes a year or more must move coal by non-road modes within five years. An escrow account must fund closure, with annual deposits of Rs 14 lakh per hectare (opencast) or Rs 2 lakh (underground).",
+            "hi": "कोयला मंत्रालय के अनुसार हर कोयला और लिग्नाइट ब्लॉक के लिए कोयला नियंत्रक संगठन से स्वीकृत खनन योजना ज़रूरी होगी, जो खान के जीवनकाल या 30 वर्ष, जो भी पहले हो, तक वैध रहेगी। प्रति वर्ष 20 लाख टन या अधिक क्षमता वाली खानों को पाँच वर्ष में सड़क के अलावा अन्य साधनों से कोयला ढुलाई करनी होगी। खान-बंदी के लिए एस्क्रो खाता खोलना होगा, जिसमें प्रति हेक्टेयर वार्षिक 14 लाख रुपये (खुली खदान) या 2 लाख रुपये (भूमिगत खदान) जमा करने होंगे।"
+          },
+          "key_points": [
+            { "en": "Mining Plan approved by Coal Controller Organisation; valid for mine life or 30 years.", "hi": "खनन योजना कोयला नियंत्रक संगठन से स्वीकृत; खान के जीवनकाल या 30 वर्ष तक वैध।" },
+            { "en": "Escrow base rate: Rs 14 lakh/ha for opencast, Rs 2 lakh/ha for underground mines.", "hi": "एस्क्रो आधार दर: खुली खदान के लिए 14 लाख रुपये/हेक्टेयर, भूमिगत के लिए 2 लाख रुपये/हेक्टेयर।" },
+            { "en": "At least 25% of reimbursements claimed must go to community development; buffer zone about 10 km.", "hi": "दावा की गई प्रतिपूर्ति का कम से कम 25% सामुदायिक विकास पर खर्च; बफ़र क्षेत्र लगभग 10 किमी।" }
+          ],
+          "exams": ["upsc", "state_psc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Water", "hi": "जल" },
+      "items": [
+        {
+          "title": { "en": "Ground Water Charges (Dispute Resolution) Scheme, 2026", "hi": "भूजल प्रभार (विवाद समाधान) योजना, 2026" },
+          "summary": {
+            "en": "The Ministry of Jal Shakti notified a one-time, one-year scheme to settle environmental compensation for groundwater drawn without approval or beyond permitted limits, in 19 states and UTs regulated by the Central Ground Water Authority. Relief is 30%-60% for projects without an NOC, 40%-70% for late renewals and 45%-75% for excess extraction, payable in one go within 60 days. Court-adjudicated cases are excluded.",
+            "hi": "जल शक्ति मंत्रालय ने केंद्रीय भूजल प्राधिकरण (CGWA) द्वारा विनियमित 19 राज्यों व केंद्रशासित प्रदेशों में बिना अनुमति या स्वीकृत सीमा से अधिक भूजल दोहन पर पर्यावरणीय क्षतिपूर्ति के निपटान हेतु एकमुश्त, एक वर्ष की योजना अधिसूचित की। बिना अनापत्ति प्रमाणपत्र (NOC) वाली परियोजनाओं को 30%-60%, देर से नवीनीकरण पर 40%-70% और अधिक दोहन पर 45%-75% राहत मिलेगी; भुगतान 60 दिनों में एकमुश्त करना होगा। न्यायालय द्वारा निर्णीत मामले इससे बाहर हैं।"
+          },
+          "key_points": [
+            { "en": "Covers 19 states/UTs where CGWA regulates groundwater extraction.", "hi": "उन 19 राज्यों/केंद्रशासित प्रदेशों पर लागू जहाँ CGWA भूजल दोहन का विनियमन करता है।" },
+            { "en": "Valid for one year from notification.", "hi": "अधिसूचना से एक वर्ष तक प्रभावी।" },
+            { "en": "Relief bands: 30-60% (no NOC), 40-70% (late renewal), 45-75% (excess extraction).", "hi": "राहत: 30-60% (NOC नहीं), 40-70% (देर से नवीनीकरण), 45-75% (अधिक दोहन)।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Health and Family Welfare", "hi": "स्वास्थ्य और परिवार कल्याण" },
+      "items": [
+        {
+          "title": { "en": "Draft amendment brings antimicrobials under NDCT Rules", "hi": "मसौदा संशोधन से रोगाणुरोधी दवाएँ NDCT नियमों के दायरे में" },
+          "summary": {
+            "en": "The Health Ministry published draft amendments to the New Drugs and Clinical Trials Rules, 2019, which govern approval of new drugs, clinical trials and bioavailability/bioequivalence studies but currently exclude antimicrobials. The draft brings antimicrobials such as antiseptics and antivirals under the framework: makers would need permission from the Central Licensing Authority before seeking a licence from the State Licensing Authority. Comments were invited till December 6, 2026.",
+            "hi": "स्वास्थ्य मंत्रालय ने नई औषधि और नैदानिक परीक्षण (NDCT) नियम, 2019 में मसौदा संशोधन प्रकाशित किए। ये नियम नई दवाओं की स्वीकृति, नैदानिक परीक्षण और जैव-उपलब्धता/जैव-समतुल्यता अध्ययनों को नियंत्रित करते हैं, किंतु अभी रोगाणुरोधी दवाएँ इनमें शामिल नहीं हैं। मसौदा एंटीसेप्टिक और एंटीवायरल जैसी रोगाणुरोधी दवाओं को इस ढाँचे में लाता है: निर्माताओं को राज्य लाइसेंसिंग प्राधिकरण से लाइसेंस लेने से पहले केंद्रीय लाइसेंसिंग प्राधिकरण की अनुमति लेनी होगी। सुझाव 6 दिसंबर 2026 तक आमंत्रित थे।"
+          },
+          "key_points": [
+            { "en": "NDCT Rules, 2019 currently do not cover antimicrobials.", "hi": "NDCT नियम, 2019 में अभी रोगाणुरोधी दवाएँ शामिल नहीं।" },
+            { "en": "Central Licensing Authority permission needed before a State licence.", "hi": "राज्य लाइसेंस से पहले केंद्रीय लाइसेंसिंग प्राधिकरण की अनुमति आवश्यक।" }
+          ],
+          "exams": ["upsc", "state_psc"]
+        },
+        {
+          "title": { "en": "Draft amendments to the Drugs Rules, 1945", "hi": "औषधि नियम, 1945 में मसौदा संशोधन" },
+          "summary": {
+            "en": "Draft amendments to the Drugs Rules, 1945 propose Good Storage and Distribution Practices guidelines to keep medicines safe across the supply chain, and a separate licence for wholesale of bulk drugs (active and inactive substances). Manufacturers would need an authorised person for batch release. A licence could be suspended at once when a government analyst declares a drug Not of Standard Quality, until root cause analysis and corrective action are done.",
+            "hi": "औषधि नियम, 1945 में मसौदा संशोधनों में आपूर्ति शृंखला में दवाओं की गुणवत्ता बनाए रखने के लिए 'उत्तम भंडारण और वितरण पद्धतियाँ' (GSDP) दिशानिर्देश तथा थोक औषधियों (सक्रिय और निष्क्रिय पदार्थों) की थोक बिक्री के लिए अलग लाइसेंस प्रस्तावित हैं। निर्माताओं को बैच रिलीज़ के लिए एक अधिकृत व्यक्ति रखना होगा। सरकारी विश्लेषक द्वारा किसी दवा को 'मानक गुणवत्ता का नहीं' (NSQ) घोषित करने पर विनिर्माण लाइसेंस तुरंत निलंबित किया जा सकेगा, जो मूल कारण विश्लेषण और सुधारात्मक कार्रवाई तक जारी रहेगा।"
+          },
+          "key_points": [
+            { "en": "Good Storage and Distribution Practices (GSDP) guidelines proposed.", "hi": "उत्तम भंडारण और वितरण पद्धतियाँ (GSDP) दिशानिर्देश प्रस्तावित।" },
+            { "en": "Separate wholesale licence for bulk drugs, including active pharmaceutical ingredients.", "hi": "सक्रिय औषधीय घटकों सहित थोक औषधियों के लिए अलग थोक लाइसेंस।" },
+            { "en": "Immediate licence suspension for NSQ drugs, ordered by CLA or SLA.", "hi": "NSQ दवाओं पर केंद्रीय या राज्य लाइसेंसिंग प्राधिकरण द्वारा लाइसेंस का तत्काल निलंबन।" }
+          ],
+          "exams": ["upsc", "state_psc"]
+        },
+        {
+          "title": { "en": "PLI scheme for medical devices extended", "hi": "चिकित्सा उपकरणों के लिए PLI योजना का विस्तार" },
+          "summary": {
+            "en": "The Ministry of Chemicals and Fertilizers invited fresh applications under the PLI scheme for medical devices, launched in 2020, extended up to 2035-36, with an outlay of about Rs 2,700 crore. It prioritises critical components such as ultrasound probes and consoles across four target segments. Incentive rates are about 5% for consumables and implants, 9% for critical components and nascent high-end devices, and 6% for devices already assembled locally.",
+            "hi": "रसायन और उर्वरक मंत्रालय ने 2020 में शुरू हुई चिकित्सा उपकरणों की उत्पादन-संबद्ध प्रोत्साहन (PLI) योजना में नए आवेदन आमंत्रित किए; योजना 2035-36 तक बढ़ाई गई है और परिव्यय लगभग 2,700 करोड़ रुपये है। यह चार लक्ष्य खंडों में अल्ट्रासाउंड प्रोब और कंसोल जैसे महत्वपूर्ण पुर्ज़ों को प्राथमिकता देती है। प्रोत्साहन दर उपभोग्य वस्तुओं व प्रत्यारोपणों के लिए लगभग 5%, महत्वपूर्ण पुर्ज़ों और नवोदित उच्च-स्तरीय उपकरणों के लिए 9% तथा देश में पहले से असेंबल होने वाले उपकरणों के लिए 6% है।"
+          },
+          "key_points": [
+            { "en": "Launched in 2020; extended up to 2035-36; outlay about Rs 2,700 crore.", "hi": "2020 में शुरू; 2035-36 तक विस्तारित; परिव्यय लगभग 2,700 करोड़ रुपये।" },
+            { "en": "Four segments; applicants get three years to set up facilities.", "hi": "चार खंड; आवेदकों को इकाइयाँ लगाने के लिए तीन वर्ष।" },
+            { "en": "Minimum sales threshold dropped; minimum investment reduced.", "hi": "न्यूनतम बिक्री सीमा समाप्त; न्यूनतम निवेश आवश्यकता घटाई गई।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Agriculture", "hi": "कृषि" },
+      "items": [
+        {
+          "title": { "en": "Six brownfield urea plants approved", "hi": "छह ब्राउनफ़ील्ड यूरिया संयंत्रों को मंज़ूरी" },
+          "summary": {
+            "en": "Under the National Investment Policy for Urea, 2026, the Centre approved six brownfield urea projects worth about Rs 54,000 crore, each with 12.7 lakh metric tonnes of annual capacity. Two will replace public sector plants at Chennai (Tamil Nadu) and Nangal (Punjab); four are private and cooperative expansions in Rajasthan, Uttar Pradesh and West Bengal. In 2025-26, India produced 293 LMT of urea against consumption of about 400 LMT.",
+            "hi": "राष्ट्रीय यूरिया निवेश नीति, 2026 के तहत केंद्र ने लगभग 54,000 करोड़ रुपये की छह ब्राउनफ़ील्ड यूरिया परियोजनाओं को मंज़ूरी दी, जिनमें प्रत्येक की वार्षिक क्षमता 12.7 लाख मीट्रिक टन होगी। दो परियोजनाएँ चेन्नई (तमिलनाडु) और नांगल (पंजाब) के सार्वजनिक क्षेत्र के संयंत्रों का स्थान लेंगी; चार राजस्थान, उत्तर प्रदेश और पश्चिम बंगाल में निजी और सहकारी उद्यमों के क्षमता विस्तार हैं। 2025-26 में यूरिया उत्पादन 293 लाख मीट्रिक टन और खपत लगभग 400 लाख मीट्रिक टन रही।"
+          },
+          "key_points": [
+            { "en": "Six projects, about Rs 54,000 crore; 12.7 LMT per plant per year.", "hi": "छह परियोजनाएँ, लगभग 54,000 करोड़ रुपये; प्रति संयंत्र 12.7 लाख मीट्रिक टन वार्षिक।" },
+            { "en": "Replacement plants at Chennai and Nangal.", "hi": "चेन्नई और नांगल में प्रतिस्थापन संयंत्र।" },
+            { "en": "2025-26: production 293 LMT vs consumption about 400 LMT.", "hi": "2025-26: उत्पादन 293 लाख मीट्रिक टन, खपत लगभग 400 लाख मीट्रिक टन।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Communications", "hi": "संचार" },
+      "items": [
+        {
+          "title": { "en": "TRAI recommendations on satellite communication network providers", "hi": "उपग्रह संचार नेटवर्क प्रदाताओं पर TRAI की सिफ़ारिशें" },
+          "summary": {
+            "en": "TRAI recommended a separate authorisation for Satellite Communication Network (SCN) providers, who would serve eligible service providers but not end users directly. It would cover the national area for up to 20 years, renewable for 20 more. Feeder-link FSS spectrum would be assigned administratively, valid up to five years plus two. SCN providers could share partners' spectrum. The authorisation fee would be 8% of adjusted gross revenue, with no minimum.",
+            "hi": "TRAI ने उपग्रह संचार नेटवर्क (SCN) प्रदाताओं के लिए अलग प्राधिकरण की सिफ़ारिश की; ये पात्र सेवा प्रदाताओं को सेवा देंगे, किंतु सीधे उपयोगकर्ताओं को नहीं। प्राधिकरण राष्ट्रीय क्षेत्र के लिए 20 वर्ष तक का होगा, जिसे 20 वर्ष और बढ़ाया जा सकेगा। फ़ीडर लिंक के लिए FSS स्पेक्ट्रम प्रशासनिक रूप से आवंटित होगा, जो पाँच वर्ष तक (दो वर्ष के विस्तार योग्य) वैध होगा। SCN प्रदाता साझेदारों का स्पेक्ट्रम साझा कर सकेंगे। प्राधिकरण शुल्क समायोजित सकल राजस्व (AGR) का 8% होगा, न्यूनतम शुल्क नहीं।"
+          },
+          "key_points": [
+            { "en": "SCN providers cannot serve end users directly.", "hi": "SCN प्रदाता सीधे अंतिम उपयोगकर्ताओं को सेवा नहीं दे सकेंगे।" },
+            { "en": "Authorisation: national area, up to 20 years, renewable up to 20 years.", "hi": "प्राधिकरण: राष्ट्रीय क्षेत्र, 20 वर्ष तक, 20 वर्ष तक नवीकरणीय।" },
+            { "en": "Fee: 8% of AGR with no minimum; feeder-link spectrum assigned administratively.", "hi": "शुल्क: AGR का 8%, कोई न्यूनतम नहीं; फ़ीडर लिंक स्पेक्ट्रम प्रशासनिक आवंटन से।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Rural Development", "hi": "ग्रामीण विकास" },
+      "items": [
+        {
+          "title": { "en": "VB-G RAM G (Grievance Redressal) Rules, 2026 notified", "hi": "VB-G RAM G (शिकायत निवारण) नियम, 2026 अधिसूचित" },
+          "summary": {
+            "en": "The Ministry of Rural Development notified grievance rules under the VB-G RAM G Act, 2025, which guarantees 125 days of work a year to rural households. States must set up grievance mechanisms at Gram Panchayat, Block and District levels. Grievance Redressal Officers must finish enquiries in seven working days and resolve complaints in 15 days, or escalate them. Complaints can be filed in person, by post, online or by phone.",
+            "hi": "ग्रामीण विकास मंत्रालय ने VB-G RAM G अधिनियम, 2025 के तहत शिकायत निवारण नियम अधिसूचित किए; यह अधिनियम ग्रामीण परिवारों को प्रति वर्ष 125 दिन के रोज़गार की गारंटी देता है। राज्यों को ग्राम पंचायत, ब्लॉक और ज़िला स्तर पर शिकायत निवारण तंत्र बनाना होगा। शिकायत निवारण अधिकारी सात कार्यदिवस में जाँच पूरी करेंगे और 15 दिन में शिकायत का निपटारा करेंगे, अन्यथा उसे ऊपर भेजा जाएगा। शिकायत व्यक्तिगत रूप से, डाक, ऑनलाइन या फ़ोन से दर्ज हो सकती है।"
+          },
+          "key_points": [
+            { "en": "VB-G RAM G Act, 2025 guarantees 125 days of employment a year.", "hi": "VB-G RAM G अधिनियम, 2025 प्रति वर्ष 125 दिन के रोज़गार की गारंटी देता है।" },
+            { "en": "Enquiry within seven working days; resolution within 15 days.", "hi": "सात कार्यदिवस में जाँच; 15 दिन में निपटारा।" },
+            { "en": "No complaint may be refused for format, language or procedural defects.", "hi": "प्रारूप, भाषा या प्रक्रियात्मक कमी के कारण कोई शिकायत अस्वीकार नहीं होगी।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways", "teaching"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "Energy", "hi": "ऊर्जा" },
+      "items": [
+        {
+          "title": { "en": "VGF scheme for grid-scale energy storage", "hi": "ग्रिड-स्तरीय ऊर्जा भंडारण के लिए VGF योजना" },
+          "summary": {
+            "en": "The Cabinet approved a Viability Gap Funding scheme with Rs 14,500 crore of support from 2026-27 to 2030-31 for grid-scale energy storage. It targets 60 GWh of pumped storage hydro, 30 GWh of battery energy storage and 2 GWh from alternative technologies, a total of 92 GWh. Public and private distribution companies are eligible, and battery projects need at least 40% domestic content.",
+            "hi": "मंत्रिमंडल ने ग्रिड-स्तरीय ऊर्जा भंडारण के लिए व्यवहार्यता अंतर वित्तपोषण (VGF) योजना को मंज़ूरी दी, जिसमें 2026-27 से 2030-31 तक 14,500 करोड़ रुपये की सहायता दी जाएगी। लक्ष्य 60 GWh पंप भंडारण जलविद्युत, 30 GWh बैटरी ऊर्जा भंडारण और 2 GWh वैकल्पिक तकनीकों से, कुल 92 GWh है। सार्वजनिक और निजी बिजली वितरण कंपनियाँ पात्र हैं, और बैटरी परियोजनाओं में कम से कम 40% घरेलू सामग्री अनिवार्य है।"
+          },
+          "key_points": [
+            { "en": "Rs 14,500 crore for 92 GWh, 2026-27 to 2030-31.", "hi": "92 GWh के लिए 14,500 करोड़ रुपये, 2026-27 से 2030-31।" },
+            { "en": "60 GWh pumped storage + 30 GWh BESS + 2 GWh alternative technologies.", "hi": "60 GWh पंप भंडारण + 30 GWh BESS + 2 GWh वैकल्पिक तकनीकें।" },
+            { "en": "Minimum 40% domestic content in BESS projects; discoms eligible.", "hi": "BESS परियोजनाओं में न्यूनतम 40% घरेलू सामग्री; वितरण कंपनियाँ पात्र।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "banking"]
+        }
+      ]
+    },
+    {
+      "sector": { "en": "External Affairs", "hi": "विदेश मामले" },
+      "items": [
+        {
+          "title": { "en": "PM at India-ASEAN and East Asia Summits in Manila", "hi": "मनीला में भारत-आसियान और पूर्वी एशिया शिखर सम्मेलन में प्रधानमंत्री" },
+          "summary": {
+            "en": "Prime Minister Narendra Modi attended the 23rd India-ASEAN Summit and the 21st East Asia Summit in Manila, Philippines. Outcomes included an ASEAN-India joint statement on disaster management cooperation, an EAS leaders' statement on fighting online scams and an EAS declaration on stability and renewal. Initiatives covered maritime cooperation, cyber forensics training, nuclear energy and space, critical minerals, and education and youth exchanges.",
+            "hi": "प्रधानमंत्री नरेंद्र मोदी ने फ़िलीपींस के मनीला में 23वें भारत-आसियान शिखर सम्मेलन और 21वें पूर्वी एशिया शिखर सम्मेलन (EAS) में भाग लिया। परिणामों में आपदा प्रबंधन सहयोग पर आसियान-भारत संयुक्त वक्तव्य, ऑनलाइन घोटालों से निपटने पर EAS नेताओं का वक्तव्य और स्थिरता व नवीकरण पर EAS घोषणा शामिल हैं। समुद्री सहयोग, साइबर फ़ोरेंसिक प्रशिक्षण, परमाणु ऊर्जा और अंतरिक्ष, महत्वपूर्ण खनिज तथा शिक्षा और युवा आदान-प्रदान में पहलें घोषित हुईं।"
+          },
+          "key_points": [
+            { "en": "23rd India-ASEAN Summit and 21st EAS held in Manila, Philippines.", "hi": "23वाँ भारत-आसियान शिखर सम्मेलन और 21वाँ EAS मनीला, फ़िलीपींस में।" },
+            { "en": "ASEAN-India joint statement on disaster management cooperation.", "hi": "आपदा प्रबंधन सहयोग पर आसियान-भारत संयुक्त वक्तव्य।" },
+            { "en": "EAS statement on cooperation against online scams.", "hi": "ऑनलाइन घोटालों के विरुद्ध सहयोग पर EAS वक्तव्य।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways", "defence"]
+        },
+        {
+          "title": { "en": "Quad Leaders' Summit in Manila", "hi": "मनीला में क्वाड नेताओं का शिखर सम्मेलन" },
+          "summary": {
+            "en": "The Quad Leaders' Summit of India, Australia, Japan and the United States was held in Manila on November 17, 2026. Announcements included a Quad business leaders' forum, Indo-Pacific maritime surveillance collaboration, a Quad maritime exercise of patrol aircraft in 2027, wider partnership on connectivity and electricity cables, and stronger cybersecurity cooperation.",
+            "hi": "भारत, ऑस्ट्रेलिया, जापान और संयुक्त राज्य अमेरिका के क्वाड नेताओं का शिखर सम्मेलन 17 नवंबर 2026 को मनीला में हुआ। घोषणाओं में क्वाड व्यापार नेता मंच, हिंद-प्रशांत समुद्री निगरानी सहयोग, 2027 में गश्ती विमानों का क्वाड समुद्री अभ्यास, कनेक्टिविटी और बिजली केबलों के लिए साझेदारी का विस्तार तथा साइबर सुरक्षा सहयोग को मज़बूत करना शामिल हैं।"
+          },
+          "key_points": [
+            { "en": "Held in Manila on November 17, 2026.", "hi": "17 नवंबर 2026 को मनीला में आयोजित।" },
+            { "en": "Quad maritime exercise of patrol aircraft planned for 2027.", "hi": "2027 में गश्ती विमानों का क्वाड समुद्री अभ्यास प्रस्तावित।" },
+            { "en": "Members: India, Australia, Japan, United States.", "hi": "सदस्य: भारत, ऑस्ट्रेलिया, जापान, संयुक्त राज्य अमेरिका।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "defence"]
+        },
+        {
+          "title": { "en": "Nepal Prime Minister Balendra Shah visits India", "hi": "नेपाल के प्रधानमंत्री बालेन्द्र शाह की भारत यात्रा" },
+          "summary": {
+            "en": "Nepal's Prime Minister Balendra Shah visited India. Agreements covered policing and forensics, civil service capacity building, traditional medicine, satellite communication, urban development, and livestock and fisheries. India announced a Rs 15,000 crore reconstruction and infrastructure grant, a Rs 11,500 crore Line of Credit for energy, two new ports for Nepal's transit trade, an IIT campus in Nepal, an agro-industrial park in Chitwan and a Kathmandu-Bhairahawa-Lucknow air route.",
+            "hi": "नेपाल के प्रधानमंत्री बालेन्द्र शाह ने भारत की यात्रा की। पुलिस व्यवस्था और फ़ोरेंसिक, सिविल सेवा क्षमता निर्माण, पारंपरिक चिकित्सा, उपग्रह संचार, शहरी विकास तथा पशुधन और मत्स्य पालन में समझौते हुए। भारत ने 15,000 करोड़ रुपये के पुनर्निर्माण और अवसंरचना अनुदान, ऊर्जा परियोजनाओं के लिए 11,500 करोड़ रुपये की ऋण सहायता (Line of Credit), नेपाल के पारगमन व्यापार के लिए दो नए बंदरगाह, नेपाल में IIT परिसर, चितवन में कृषि-औद्योगिक पार्क और काठमांडू-भैरहवा-लखनऊ हवाई मार्ग की घोषणा की।"
+          },
+          "key_points": [
+            { "en": "Rs 15,000 crore grant and Rs 11,500 crore Line of Credit for energy.", "hi": "15,000 करोड़ रुपये का अनुदान और ऊर्जा के लिए 11,500 करोड़ रुपये की ऋण सहायता।" },
+            { "en": "IIT campus in Nepal; agro-industrial park in Chitwan.", "hi": "नेपाल में IIT परिसर; चितवन में कृषि-औद्योगिक पार्क।" },
+            { "en": "Location survey for the Raxaul-Kathmandu electrified rail line finalised.", "hi": "रक्सौल-काठमांडू विद्युतीकृत रेल लाइन का स्थान सर्वेक्षण पूरा।" }
+          ],
+          "exams": ["upsc", "state_psc", "ssc", "railways", "defence"]
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "question": {
+        "en": "The Constitution (132nd Amendment) Bill, 2026 proposes to raise the maximum strength of Lok Sabha from 550 to:",
+        "hi": "संविधान (132वाँ संशोधन) विधेयक, 2026 लोकसभा की अधिकतम सदस्य संख्या 550 से बढ़ाकर कितनी करने का प्रस्ताव करता है?"
+      },
+      "options": { "en": ["700", "750", "800", "850"], "hi": ["700", "750", "800", "850"] },
+      "answer": 3,
+      "explanation": {
+        "en": "The Bill raises the Lok Sabha cap from 550 to 850 and a state Assembly cap from 500 to 650.",
+        "hi": "विधेयक लोकसभा की अधिकतम सीमा 550 से 850 और राज्य विधानसभा की 500 से 650 करता है।"
+      }
+    },
+    {
+      "question": {
+        "en": "Consider the following statements about the Delimitation Commission proposed under the Delimitation (Second) Bill, 2026:\n1. Its Chairperson must be a serving or former Judge of the Supreme Court.\n2. Five Lok Sabha members and five Assembly members from each state will be its voting members.\nWhich of the statements given above is/are correct?",
+        "hi": "परिसीमन (द्वितीय) विधेयक, 2026 के तहत प्रस्तावित परिसीमन आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका अध्यक्ष सर्वोच्च न्यायालय का वर्तमान या पूर्व न्यायाधीश होगा।\n2. प्रत्येक राज्य से पाँच लोकसभा सदस्य और पाँच विधानसभा सदस्य इसके मताधिकार-प्राप्त सदस्य होंगे।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+      },
+      "options": {
+        "en": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+        "hi": ["केवल 1", "केवल 2", "1 और 2 दोनों", "न तो 1 और न ही 2"]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Statement 1 is correct: the Chairperson is or has been a Supreme Court Judge. Statement 2 is incorrect: the five MPs and five MLAs per state are non-voting associate members.",
+        "hi": "कथन 1 सही है: अध्यक्ष सर्वोच्च न्यायालय का वर्तमान या पूर्व न्यायाधीश होगा। कथन 2 गलत है: प्रत्येक राज्य के पाँच सांसद और पाँच विधायक मताधिकार-रहित सहयोगी सदस्य होंगे।"
+      }
+    },
+    {
+      "question": {
+        "en": "Under the changes to the Agnipath scheme approved in November 2026, Agniveers not selected for regular service will be engaged for an additional period of:",
+        "hi": "नवंबर 2026 में अग्निपथ योजना में स्वीकृत बदलावों के अनुसार, नियमित सेवा के लिए न चुने गए अग्निवीरों को कितनी अतिरिक्त अवधि के लिए सेवा में रखा जाएगा?"
+      },
+      "options": {
+        "en": ["One year", "Two years", "Three years", "Four years"],
+        "hi": ["एक वर्ष", "दो वर्ष", "तीन वर्ष", "चार वर्ष"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The remaining 75% of Agniveers will serve two more years with higher pay and an enhanced Seva Nidhi, after which they may enrol as regular soldiers.",
+        "hi": "शेष 75% अग्निवीर अधिक पारिश्रमिक और बढ़ी हुई सेवा निधि के साथ दो वर्ष और सेवा करेंगे, जिसके बाद वे नियमित सैनिक बन सकेंगे।"
+      }
+    },
+    {
+      "question": {
+        "en": "Consider the following statements regarding the Credit Guarantee Fund for Micro Units (CGFMU):\n1. It has been continued until March 31, 2031.\n2. It will have a corpus of Rs 5,000 crore.\n3. The annual guarantee fee payable by lending institutions has been reduced from 1% to 0.5%.\nWhich of the statements given above is/are correct?",
+        "hi": "सूक्ष्म इकाइयों के लिए ऋण गारंटी कोष (CGFMU) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे 31 मार्च 2031 तक जारी रखा गया है।\n2. इसकी निधि 5,000 करोड़ रुपये होगी।\n3. ऋणदाता संस्थाओं द्वारा देय वार्षिक गारंटी शुल्क 1% से घटाकर 0.5% किया गया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+      },
+      "options": {
+        "en": ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+        "hi": ["केवल 1", "केवल 1 और 2", "केवल 2 और 3", "1, 2 और 3"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Statement 1 is correct: CGFMU runs till March 31, 2031. Statement 2 is correct: the corpus is Rs 5,000 crore. Statement 3 is incorrect: the fee falls from 1% to 0.75%.",
+        "hi": "कथन 1 सही है: CGFMU 31 मार्च 2031 तक जारी रहेगा। कथन 2 सही है: निधि 5,000 करोड़ रुपये है। कथन 3 गलत है: शुल्क 1% से घटकर 0.75% हुआ है।"
+      }
+    },
+    {
+      "question": {
+        "en": "Consider the following pairs regarding IRDAI's four-layer motor insurance structure for private vehicles:\n1. Third-party liability : Mandatory\n2. Own-damage cover : Mandatory\n3. Personal accident cover for the owner-insured : Mandatory\nWhich of the pairs given above is/are correctly matched?",
+        "hi": "निजी वाहनों के लिए IRDAI के चार-स्तरीय मोटर बीमा ढाँचे के संबंध में निम्नलिखित युग्मों पर विचार कीजिए:\n1. तृतीय-पक्ष दायित्व : अनिवार्य\n2. स्वयं-क्षति कवर : अनिवार्य\n3. बीमित मालिक के लिए व्यक्तिगत दुर्घटना कवर : अनिवार्य\nउपर्युक्त युग्मों में से कौन-सा/से सही सुमेलित है/हैं?"
+      },
+      "options": {
+        "en": ["1 only", "1 and 2 only", "1 and 3 only", "1, 2 and 3"],
+        "hi": ["केवल 1", "केवल 1 और 2", "केवल 1 और 3", "1, 2 और 3"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Pair 1 is correct: third-party liability is mandatory. Pair 2 is incorrect: own-damage cover is optional. Pair 3 is correct: personal accident cover is mandatory for the owner-insured.",
+        "hi": "युग्म 1 सही है: तृतीय-पक्ष दायित्व अनिवार्य है। युग्म 2 गलत है: स्वयं-क्षति कवर वैकल्पिक है। युग्म 3 सही है: बीमित मालिक के लिए व्यक्तिगत दुर्घटना कवर अनिवार्य है।"
+      }
+    },
+    {
+      "question": {
+        "en": "Under the amended Central Motor Vehicles Rules, what is the validity of a PUC certificate for a BS-VI non-transport vehicle up to six years old?",
+        "hi": "संशोधित केंद्रीय मोटर यान नियमों के अनुसार, छह वर्ष तक पुराने BS-VI गैर-परिवहन वाहन के PUC प्रमाणपत्र की वैधता कितनी है?"
+      },
+      "options": {
+        "en": ["One year", "Two years", "Three years", "Five years"],
+        "hi": ["एक वर्ष", "दो वर्ष", "तीन वर्ष", "पाँच वर्ष"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Validity rose from one year to three years for such non-transport vehicles; for transport vehicles it is two years.",
+        "hi": "ऐसे गैर-परिवहन वाहनों के लिए वैधता एक वर्ष से बढ़ाकर तीन वर्ष की गई; परिवहन वाहनों के लिए यह दो वर्ष है।"
+      }
+    },
+    {
+      "question": {
+        "en": "Consider the following statements about the Capex Support Scheme to Promote Critical Mineral Processing:\n1. It provides a capital subsidy of 30% of eligible investment.\n2. It supports setting up two lithium processing plants and two cobalt processing plants.\nWhich of the statements given above is/are correct?",
+        "hi": "महत्वपूर्ण खनिज प्रसंस्करण को बढ़ावा देने हेतु पूंजीगत व्यय सहायता योजना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह पात्र निवेश के 30% की पूंजी सब्सिडी देती है।\n2. यह दो लिथियम प्रसंस्करण संयंत्रों और दो कोबाल्ट प्रसंस्करण संयंत्रों की स्थापना में सहायता देती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+      },
+      "options": {
+        "en": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+        "hi": ["केवल 1", "केवल 2", "1 और 2 दोनों", "न तो 1 और न ही 2"]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Statement 1 is correct: the subsidy is 30% of eligible investment. Statement 2 is incorrect: the plants are two lithium and two nickel plants; cobalt is expected only as a by-product of nickel.",
+        "hi": "कथन 1 सही है: सब्सिडी पात्र निवेश का 30% है। कथन 2 गलत है: संयंत्र दो लिथियम और दो निकल के हैं; कोबाल्ट केवल निकल के उप-उत्पाद के रूप में अपेक्षित है।"
+      }
+    },
+    {
+      "question": {
+        "en": "The Viability Gap Funding scheme for grid-scale energy storage approved in November 2026 mandates a minimum domestic content in Battery Energy Storage System projects of:",
+        "hi": "नवंबर 2026 में स्वीकृत ग्रिड-स्तरीय ऊर्जा भंडारण की व्यवहार्यता अंतर वित्तपोषण योजना में बैटरी ऊर्जा भंडारण प्रणाली परियोजनाओं के लिए न्यूनतम घरेलू सामग्री कितनी अनिवार्य है?"
+      },
+      "options": { "en": ["25%", "30%", "35%", "40%"], "hi": ["25%", "30%", "35%", "40%"] },
+      "answer": 3,
+      "explanation": {
+        "en": "The scheme (Rs 14,500 crore for 92 GWh) requires at least 40% domestic content in BESS projects.",
+        "hi": "योजना (92 GWh के लिए 14,500 करोड़ रुपये) में BESS परियोजनाओं में कम से कम 40% घरेलू सामग्री अनिवार्य है।"
+      }
+    },
+    {
+      "question": {
+        "en": "Consider the following statements about the Ground Water Charges (Dispute Resolution) Scheme, 2026:\n1. It was notified by the Ministry of Environment, Forest and Climate Change.\n2. It will remain in force for two years from the date of notification.\nWhich of the statements given above is/are correct?",
+        "hi": "भूजल प्रभार (विवाद समाधान) योजना, 2026 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय ने अधिसूचित किया है।\n2. यह अधिसूचना की तिथि से दो वर्ष तक प्रभावी रहेगी।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+      },
+      "options": {
+        "en": ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
+        "hi": ["केवल 1", "केवल 2", "1 और 2 दोनों", "न तो 1 और न ही 2"]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Statement 1 is incorrect: the scheme was notified by the Ministry of Jal Shakti. Statement 2 is incorrect: it stays in force for one year.",
+        "hi": "कथन 1 गलत है: योजना जल शक्ति मंत्रालय ने अधिसूचित की है। कथन 2 गलत है: यह एक वर्ष तक प्रभावी रहेगी।"
+      }
+    },
+    {
+      "question": {
+        "en": "Under the National Investment Policy for Urea, 2026, two of the six approved brownfield projects will replace existing public sector plants at Chennai and:",
+        "hi": "राष्ट्रीय यूरिया निवेश नीति, 2026 के तहत स्वीकृत छह ब्राउनफ़ील्ड परियोजनाओं में से दो चेन्नई और किस स्थान के मौजूदा सार्वजनिक क्षेत्र के संयंत्रों का स्थान लेंगी?"
+      },
+      "options": {
+        "en": ["Sindri", "Nangal", "Talcher", "Gorakhpur"],
+        "hi": ["सिंदरी", "नांगल", "तालचेर", "गोरखपुर"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The two replacement plants are at Chennai (Tamil Nadu) and Nangal (Punjab); the other four are expansions in Rajasthan, Uttar Pradesh and West Bengal.",
+        "hi": "दो प्रतिस्थापन संयंत्र चेन्नई (तमिलनाडु) और नांगल (पंजाब) में हैं; शेष चार राजस्थान, उत्तर प्रदेश और पश्चिम बंगाल में विस्तार परियोजनाएँ हैं।"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "front": { "en": "Delimitation Bills 2026: new maximum strength of Lok Sabha and of a state Assembly?", "hi": "परिसीमन विधेयक 2026: लोकसभा और राज्य विधानसभा की नई अधिकतम सदस्य संख्या?" },
+      "back": { "en": "Lok Sabha 850 (from 550); state Assembly 650 (from 500).", "hi": "लोकसभा 850 (550 से); राज्य विधानसभा 650 (500 से)।" }
+    },
+    {
+      "front": { "en": "Until when does the Constitution (132nd Amendment) Bill freeze states' share of Lok Sabha seats?", "hi": "संविधान (132वाँ संशोधन) विधेयक लोकसभा में राज्यों के सीट-अनुपात को कब तक स्थिर रखता है?" },
+      "back": { "en": "Until 2051 (shares are based on the 1971 census).", "hi": "2051 तक (अनुपात 1971 की जनगणना पर आधारित)।" }
+    },
+    {
+      "front": { "en": "Fast Track Special Courts scheme 2026-2031: number of courts and outlay?", "hi": "फास्ट ट्रैक विशेष न्यायालय योजना 2026-2031: न्यायालयों की संख्या और परिव्यय?" },
+      "back": { "en": "850 FTSCs (from 779); Rs 3,788 crore.", "hi": "850 FTSC (779 से); 3,788 करोड़ रुपये।" }
+    },
+    {
+      "front": { "en": "GDP growth in Q2 (July-September) 2026-27?", "hi": "2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में GDP वृद्धि?" },
+      "back": { "en": "7.9% real (8.1% a year earlier); nominal 12.5%.", "hi": "वास्तविक 7.9% (एक वर्ष पहले 8.1%); नाममात्र 12.5%।" }
+    },
+    {
+      "front": { "en": "Weights of sectors in the Index of Industrial Production?", "hi": "औद्योगिक उत्पादन सूचकांक में क्षेत्रों का भार?" },
+      "back": { "en": "Manufacturing 76%, mining 11%, electricity 10.9%.", "hi": "विनिर्माण 76%, खनन 11%, बिजली 10.9%।" }
+    },
+    {
+      "front": { "en": "What is the 'Stop Switch' in RBI's draft e-banking fraud directions?", "hi": "RBI के इलेक्ट्रॉनिक बैंकिंग धोखाधड़ी संबंधी मसौदा निर्देशों में 'स्टॉप स्विच' क्या है?" },
+      "back": { "en": "A facility to instantly disable all future customer-initiated debits from an account.", "hi": "खाते से भविष्य के सभी ग्राहक-आरंभित डेबिट को तुरंत बंद करने की सुविधा।" }
+    },
+    {
+      "front": { "en": "On which exchanges can depository receipts on InvIT units be listed?", "hi": "InvIT इकाइयों पर डिपॉज़िटरी रसीदें किन एक्सचेंजों पर सूचीबद्ध हो सकती हैं?" },
+      "back": { "en": "Only India International Exchange and NSE International Exchange in the IFSC.", "hi": "केवल IFSC में इंडिया इंटरनेशनल एक्सचेंज और NSE इंटरनेशनल एक्सचेंज।" }
+    },
+    {
+      "front": { "en": "Revised Agnipath: what happens to the 75% not taken into regular service?", "hi": "संशोधित अग्निपथ: नियमित सेवा में न लिए गए 75% अग्निवीरों का क्या होगा?" },
+      "back": { "en": "Two more years of service, then eligible to enrol as regular soldiers.", "hi": "दो वर्ष की अतिरिक्त सेवा, फिर नियमित सैनिक के रूप में भर्ती के पात्र।" }
+    },
+    {
+      "front": { "en": "Critical mineral processing capex scheme: outlay and minerals?", "hi": "महत्वपूर्ण खनिज प्रसंस्करण पूंजीगत व्यय योजना: परिव्यय और खनिज?" },
+      "back": { "en": "Rs 2,814 crore; lithium and nickel (cobalt as by-product).", "hi": "2,814 करोड़ रुपये; लिथियम और निकल (कोबाल्ट उप-उत्पाद)।" }
+    },
+    {
+      "front": { "en": "Energy storage VGF scheme: support and capacity?", "hi": "ऊर्जा भंडारण VGF योजना: सहायता और क्षमता?" },
+      "back": { "en": "Rs 14,500 crore for 92 GWh (60 pumped hydro, 30 BESS, 2 alternative).", "hi": "92 GWh के लिए 14,500 करोड़ रुपये (60 पंप भंडारण, 30 BESS, 2 वैकल्पिक)।" }
+    },
+    {
+      "front": { "en": "Days of employment guaranteed under the VB-G RAM G Act, 2025?", "hi": "VB-G RAM G अधिनियम, 2025 में कितने दिन के रोज़गार की गारंटी है?" },
+      "back": { "en": "125 days per year for rural households.", "hi": "ग्रामीण परिवारों को प्रति वर्ष 125 दिन।" }
+    },
+    {
+      "front": { "en": "Authorisation fee recommended by TRAI for satellite communication network providers?", "hi": "उपग्रह संचार नेटवर्क प्रदाताओं के लिए TRAI द्वारा अनुशंसित प्राधिकरण शुल्क?" },
+      "back": { "en": "8% of adjusted gross revenue, with no minimum fee.", "hi": "समायोजित सकल राजस्व का 8%, कोई न्यूनतम शुल्क नहीं।" }
+    }
+  ]
+}
